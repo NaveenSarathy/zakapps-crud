@@ -1,0 +1,68 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Mens Casual Shirt",
+      "price": 499,
+      "category": "Men",
+      "description": "Soft cotton shirt for casual wear.",
+      "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=500"
+    },
+    {
+      "id": "2",
+      "title": "Elegant Women's Dress",
+      "price": 799,
+      "category": "Women",
+      "description": "Comfortable and stylish black party dress.",
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=500"
+    },
+    {
+      "id": "3",
+      "title": "Smartphone XYZ",
+      "price": 19999,
+      "category": "Electronics",
+      "description": "Latest 5G smartphone with OLED display.",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
+    },
+    {
+      "id": "4",
+      "title": "Wireless Headphones",
+      "price": 2999,
+      "category": "Electronics",
+      "description": "Noise-cancelling wireless over-ear headphones.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+    },
+    {
+      "id": "5",
+      "title": "Men's Sneakers",
+      "price": 1499,
+      "category": "Men",
+      "description": "Lightweight sneakers for daily comfort.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+    },
+    {
+      "id": "6",
+      "title": "Women's Handbag",
+      "price": 1899,
+      "category": "Women",
+      "description": "Classic handbag with spacious compartments.",
+      "image": "https://images.unsplash.com/photo-1542295669297-4d352b042bca?w=500"
+    },
+    {
+      "id": "7",
+      "title": "Smart Watch Pro",
+      "price": 3999,
+      "category": "Accessories",
+      "description": "Fitness tracking smart watch with long battery life.",
+      "image": "https://images.unsplash.com/photo-1579586337278-3f436f25d4d6?w=500"
+    },
+    {
+      "id": "8",
+      "title": "Laptop Backpack",
+      "price": 999,
+      "category": "Accessories",
+      "description": "Water-resistant backpack with laptop sleeve.",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+    }
+  ]
+}
